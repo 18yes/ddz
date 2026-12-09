@@ -1,0 +1,10 @@
+{
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "frameW": 512,
+    "frameH": 512,
+    "sheetW": 2048,
+    "sheetH": 1024
+  }
+}

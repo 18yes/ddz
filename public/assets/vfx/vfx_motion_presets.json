@@ -1,0 +1,155 @@
+{
+  "version": "1.0.0",
+  "engine": "motion/react (Framer Motion v12)",
+  "presets": {
+    "straight": {
+      "initial": {
+        "opacity": 0,
+        "x": -180,
+        "scale": 0.85
+      },
+      "animate": {
+        "opacity": 1,
+        "x": 0,
+        "scale": 1.0
+      },
+      "exit": {
+        "opacity": 0,
+        "x": 180
+      },
+      "transition": {
+        "duration": 0.45,
+        "ease": "easeOut"
+      }
+    },
+    "pair_straight": {
+      "initial": {
+        "opacity": 0,
+        "scale": 0.6
+      },
+      "animate": {
+        "opacity": 1,
+        "scale": [
+          0.6,
+          1.08,
+          1.0
+        ]
+      },
+      "exit": {
+        "opacity": 0,
+        "scale": 1.15
+      },
+      "transition": {
+        "duration": 0.5
+      }
+    },
+    "airplane": {
+      "initial": {
+        "opacity": 0,
+        "x": -320,
+        "y": 140,
+        "scale": 0.7
+      },
+      "animate": {
+        "opacity": 1,
+        "x": 0,
+        "y": 0,
+        "scale": 1.05
+      },
+      "exit": {
+        "opacity": 0,
+        "x": 360,
+        "y": -160
+      },
+      "transition": {
+        "duration": 0.75,
+        "ease": "easeInOut"
+      }
+    },
+    "bomb": {
+      "initial": {
+        "opacity": 0,
+        "scale": 0.2
+      },
+      "animate": {
+        "opacity": 1,
+        "scale": [
+          0.2,
+          1.25,
+          0.96,
+          1.05
+        ]
+      },
+      "exit": {
+        "opacity": 0,
+        "scale": 1.35
+      },
+      "transition": {
+        "duration": 0.65
+      }
+    },
+    "rocket": {
+      "initial": {
+        "opacity": 0,
+        "y": 260,
+        "scale": 0.5
+      },
+      "animate": {
+        "opacity": 1,
+        "y": [
+          260,
+          -20,
+          0
+        ],
+        "scale": [
+          0.5,
+          1.2,
+          1.05
+        ]
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -280
+      },
+      "transition": {
+        "duration": 0.9
+      }
+    },
+    "spring": {
+      "initial": {
+        "opacity": 0,
+        "scale": 0.4,
+        "rotate": -12
+      },
+      "animate": {
+        "opacity": 1,
+        "scale": 1.05,
+        "rotate": 0
+      },
+      "exit": {
+        "opacity": 0,
+        "scale": 1.2
+      },
+      "transition": {
+        "duration": 0.85
+      }
+    },
+    "victory_banner": {
+      "initial": {
+        "opacity": 0,
+        "y": -60,
+        "scale": 0.8
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0,
+        "scale": 1.0
+      },
+      "transition": {
+        "type": "spring",
+        "stiffness": 280,
+        "damping": 20
+      }
+    }
+  }
+}

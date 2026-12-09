@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "sampleRate": 48000,
+  "buses": {
+    "voice": {
+      "targetLufs": -14.0,
+      "truePeakDb": -1.0,
+      "duckBgmDb": -6.0,
+      "attackMs": 30,
+      "releaseMs": 350
+    },
+    "sfx": {
+      "targetLufs": -14.5,
+      "bombLufs": -12.0,
+      "duckBgmOnBombDb": -9.0,
+      "pitchJitterPct": 4,
+      "roundRobinPool": 3
+    },
+    "bgm": {
+      "targetLufs": -18.0,
+      "crossfadeMs": 1200,
+      "states": [
+        "lobby",
+        "classic",
+        "endgame",
+        "high_stakes",
+        "practice"
+      ]
+    }
+  },
+  "iosWechatResumeEvents": [
+    "visibilitychange",
+    "pageshow",
+    "pointerdown",
+    "touchstart"
+  ]
+}
